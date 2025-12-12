@@ -7,6 +7,7 @@ use App\Http\Controllers\CookFAQController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\IndexController;
 use App\Http\Controllers\MovieController;
+use App\Http\Controllers\RickmortyController;
 use App\Http\Controllers\StudioController;
 use App\Models\Studio;
 
@@ -30,4 +31,5 @@ Route::resource('animes', AnimeController::class);
 
 Route::resource('characters',CharacterController::class);
 
-
+Route::get('rickmorty', [RickmortyController::class,'rickmorty'])
+->name("rickmorty");

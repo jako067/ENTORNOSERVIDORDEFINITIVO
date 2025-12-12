@@ -6,5 +6,5 @@
     <li> <a href="{{route('animes.index')}}"> animes</a></li>
     <li> <a href="{{route('characters.index')}}"> characters</a></li>
     <li> <a href="{{route('animes.create')}}"> Añadir un anime</a></li>
-    
+    <li> <a href="{{route('rickmorty')}}"> Rick y Morty</a></li>
 </ul>
