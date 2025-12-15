@@ -34,7 +34,7 @@ Route::resource('characters',CharacterController::class);
 Route::get('rickmorty', [RickmortyController::class,'rickmorty'])
 ->name("rickmorty");
 
-Route::get('rickmorty/search', [RickmortyController::class,'search'])
+Route::post('rickmorty/search', [RickmortyController::class,'search'])
 ->name("rickmorty.search");
 
 Route::get('rickmorty/{id}', [RickmortyController::class,'getCharacterById'])

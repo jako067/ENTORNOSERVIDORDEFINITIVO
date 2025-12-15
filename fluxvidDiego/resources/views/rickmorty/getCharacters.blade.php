@@ -6,7 +6,8 @@
 
     <h1>Lista de personajes: </h1>
 
-    <form action="{{route('rickmorty.search')}}">
+    <form action="{{route('rickmorty.search')}}" method="post">
+        @csrf
         <label for="search">Busque un personaje</label>
         <input type="text" name="search">
         <input type="submit" value="buscar">
